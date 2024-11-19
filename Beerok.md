@@ -24,4 +24,4 @@ Nous devions répondre à un appel d'offres d'une entreprise fictive dénommée 
 > * Gestion de projet 
 > * Réponse aux appels d’offres
 
-![Plan](https://ibb.co/L866ZP4)
+![Plan](https://www.hebergeur-image.com/upload/82.67.100.22-673d0a1425383.jpg)
