@@ -25,3 +25,4 @@ Nous devions répondre à un appel d'offres d'une entreprise fictive dénommée 
 > * Réponse aux appels d’offres
 
 ![Plan](https://www.hebergeur-image.com/upload/82.67.100.22-673d0a1425383.jpg)
+![coeur du réseaux]('https://www.hebergeur-image.com/upload/82.67.100.22-673d0a6f79431.jpg')
